@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Natália Caetano de Oliveira | Portfólio</title>
+<meta name="claude:search" content="Portfólio pessoal de uma página de Natália Caetano de Oliveira, técnica em desenvolvimento de sistemas de Betim (MG). Apresenta sobre ela, habilidades em JavaScript, Python, React, HTML e CSS, formação, cursos, projetos e contato. Visual limpo em azul e branco, parecido com um currículo online ou site pessoal de desenvolvedora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --surface:#f3f5fd; --text:#14172b; --muted:#5b6078; --line:#e0e4f4; --accent:#4c5fe8; --on-accent:#ffffff;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0f1220;--surface:#171b30;--text:#e8eaf6;--muted:#a0a6c4;--line:#262b45;--accent:#8d9bff;--on-accent:#0f1220;}
+}
+:root[data-theme="dark"]{--bg:#0f1220;--surface:#171b30;--text:#e8eaf6;--muted:#a0a6c4;--line:#262b45;--accent:#8d9bff;--on-accent:#0f1220;}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:1.0625rem;line-height:1.65}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+nav{display:flex;gap:22px;flex-wrap:wrap;padding:22px 0;font-size:.95rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent)}
+
+.hero{padding:clamp(48px,10vw,110px) 0 clamp(48px,8vw,90px)}
+.hero h1{margin:0;font-weight:500;font-size:clamp(2.6rem,9vw,5.6rem);line-height:1.02;letter-spacing:-.02em;color:var(--accent)}
+.hero .role{margin:22px 0 0;font-size:clamp(1.1rem,2.6vw,1.45rem);font-weight:500}
+.hero .lead{margin:14px 0 0;max-width:34em;color:var(--muted)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:500;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.btn.ghost{color:var(--accent)}
+.btn:hover{opacity:.88}
+
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{margin:0 0 26px;font-size:1.55rem;font-weight:500;color:var(--accent)}
+.grid{display:grid;grid-template-columns:200px 1fr;gap:10px 40px}
+.grid dt{font-weight:500;color:var(--muted)}
+.grid dd{margin:0 0 14px;font-size:1.2rem;font-weight:500}
+p{max-width:40em;margin:0 0 14px}
+
+.item{margin:0 0 26px}
+.item h3{margin:0;font-size:1.15rem;font-weight:700}
+.item .when{color:var(--muted);font-size:.95rem}
+.courses{list-style:none;margin:0;padding:0}
+.courses li{padding:14px 0;border-bottom:1px solid var(--line)}
+.courses li:last-child{border-bottom:0}
+
+.proj{display:grid;grid-template-columns:1fr;gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
+.proj h3{margin:0;font-size:1.2rem;font-weight:700}
+.proj a{font-weight:500}
+.proj .tags{color:var(--muted);font-size:.95rem}
+.proj p{margin:2px 0 6px}
+.feature{background:var(--surface);border-radius:14px;padding:26px;margin-bottom:22px}
+.feature h3{margin:0 0 4px;font-size:1.25rem}
+.feature .tags{color:var(--muted);font-size:.95rem;margin-bottom:12px}
+.feature ul{margin:10px 0 0;padding-left:1.2em}
+.feature li{margin-bottom:6px}
+
+.contact a{font-size:1.25rem;font-weight:500;overflow-wrap:anywhere}
+.contact p{margin:0 0 8px}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+
+@media (max-width:640px){
+  .grid{grid-template-columns:1fr}
+  .grid dd{margin-bottom:20px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Seções">
+    <a href="#sobre">Sobre</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#formacao">Formação</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <header class="hero">
+    <h1>Natália Caetano de Oliveira</h1>
+    <p class="role">Técnica em Desenvolvimento de Sistemas</p>
+    <p class="lead">Crio soluções práticas com JavaScript, Python e React e atuo como analista de negócios em projetos em equipe. Busco minha primeira oportunidade em análise de negócios ou desenvolvimento de software.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:nataliacaetano439@gmail.com">Enviar e-mail</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/nat%C3%A1lia-caetano-8a1675324/" target="_blank" rel="noopener">Ver LinkedIn</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <h2>Sobre</h2>
+      <p>Sou de Betim, Minas Gerais, e concluí o curso técnico em Desenvolvimento de Sistemas. Gosto de aprender continuamente, de resolver problemas com lógica e de transformar ideias em soluções que funcionam.</p>
+      <p>Tenho interesse em desenvolvimento de software, análise de negócios e gerenciamento de dados. Já atuei como gerente de projetos, o que me ajuda a unir visão técnica, organização e trabalho em equipe.</p>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <dl class="grid">
+        <dt>Linguagens</dt><dd>JavaScript, Python</dd>
+        <dt>Front-end</dt><dd>React, HTML e CSS</dd>
+        <dt>Áreas</dt><dd>Análise de negócios, levantamento de requisitos, gerenciamento de projetos, Business Intelligence, gerenciamento de dados, lógica de programação</dd>
+        <dt>Competências</dt><dd>Liderança, trabalho em equipe, resolução de problemas, pesquisa, estratégia, proatividade</dd>
+      </dl>
+    </section>
+
+    <section id="formacao">
+      <h2>Formação e cursos</h2>
+      <div class="item">
+        <h3>Técnico em Desenvolvimento de Sistemas</h3>
+        <div>Escola Estadual Newton Amaral</div>
+        <div class="when">Fevereiro de 2024 a dezembro de 2026, concluído</div>
+      </div>
+      <ul class="courses">
+        <li>AI React Front-end Santander 2026</li>
+        <li>Dados e sensores no campo: a base da IA</li>
+        <li>Ferramentas digitais e plataformas de IA para o agro</li>
+        <li>Aspectos introdutórios de Business Intelligence</li>
+      </ul>
+    </section>
+
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div class="feature">
+        <h3>GoSchool (TCC)</h3>
+        <div class="tags">Projeto em equipe | HTML, CSS, JavaScript, Node.js, MySQL</div>
+        <p>Sistema de gestão escolar com áreas para alunos, professores e administradores. Reúne reservas de ambientes, cardápio escolar, controle de insumos e desperdício e um painel de desempenho acadêmico.</p>
+        <p>Atuei como analista de negócios em uma equipe de 8 integrantes, no levantamento e na documentação dos requisitos do sistema.</p>
+      </div>
+      <div class="feature">
+        <h3>Análise de cancelamento de clientes de um banco</h3>
+        <div class="tags">Python, pandas, Plotly, Google Colab</div>
+        <p>Análise de dados de clientes de um banco para entender por que alguns cancelam o serviço. Tratei a base, separei clientes ativos e cancelados e comparei cada característica em gráficos interativos. O que encontrei:</p>
+        <ul>
+          <li>Quanto mais produtos o cliente tem, menor a taxa de cancelamento.</li>
+          <li>Mais transações e valores maiores estão ligados a menos cancelamentos.</li>
+          <li>Quanto maior o contato do cliente com a empresa, maior o cancelamento.</li>
+        </ul>
+      </div>
+      <div class="proj">
+        <h3>Império Cerimonial</h3>
+        <div class="tags">JavaScript</div>
+        <p>Plataforma que conecta profissionais que querem trabalhar de forma autônoma a clientes que desejam montar seu evento e acompanhar o orçamento.</p>
+        <div><a href="https://github.com/nataliacaetano439-art/Imperio-cerimonial" target="_blank" rel="noopener">Ver código no GitHub</a></div>
+      </div>
+      <div class="proj">
+        <h3>VITAMET</h3>
+        <div class="tags">Projeto em equipe</div>
+        <p>Projeto de uma clínica veterinária desenvolvido em equipe. Atuei como analista de negócios da equipe.</p>
+        <div><a href="https://github.com/Kr-kenTech/VITAMET" target="_blank" rel="noopener">Ver código no GitHub</a></div>
+      </div>
+      <div class="proj">
+        <h3>Educador Financeiro</h3>
+        <div class="tags">TypeScript</div>
+        <p>Criado para jovens no primeiro emprego que ainda não sabem diferenciar vontade de necessidade na hora de gastar.</p>
+        <div><a href="https://github.com/nataliacaetano439-art/Educador-Financeiro-" target="_blank" rel="noopener">Ver código no GitHub</a></div>
+      </div>
+      <div class="proj">
+        <h3>Restaurante Sabor na Brasa</h3>
+        <div class="tags">Python</div>
+        <p>Sistema que permite cadastrar restaurantes, visualizar os restaurantes cadastrados e alterar o estado de funcionamento de cada um.</p>
+        <div><a href="https://github.com/nataliacaetano439-art/Restaurante-Sabor_na_brasa" target="_blank" rel="noopener">Ver código no GitHub</a></div>
+      </div>
+    </section>
+
+    <section id="contato" class="contact">
+      <h2>Contato</h2>
+      <p>Vamos conversar sobre oportunidades?</p>
+      <p><a href="mailto:nataliacaetano439@gmail.com">nataliacaetano439@gmail.com</a></p>
+      <p><a href="https://www.linkedin.com/in/nat%C3%A1lia-caetano-8a1675324/" target="_blank" rel="noopener">LinkedIn: Natália Caetano</a></p>
+    </section>
+  </main>
+
+  <footer>Natália Caetano de Oliveira, Betim, MG</footer>
+</div>
+</body>
+</html>
